@@ -4,6 +4,26 @@
 <head>
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
     <title>Brawlping</title>
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Brawlping">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brawlping">
+<meta property="og:title" content="Brawlping">
+<meta property="og:description" content="Measure your latency to Brawl Stars servers.">
+<meta property="og:url" content="https://brawlping.github.io/info/">
+<meta property="og:image" content="https://brawlping.github.io/info/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brawlping">
+<meta name="twitter:description" content="Measure your latency to Brawl Stars servers.">
+<meta name="twitter:image" content="https://brawlping.github.io/info/preview.png">
     <meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'/>
     <meta name='description'
@@ -186,6 +206,7 @@ th:last-child, td:last-child {
 }
 
 /* Region Color Definitions */
+.strip-APAC{background:#ee00ff;box-shadow:0 0 6px #ee00ff}
 .strip-EA  { background-color: #ff00f2; box-shadow: 0 0 6px #ff00f2; } /* Pink */
 .strip-SEA{ background-color: #ff008c; box-shadow: 0 0 6px #ff008c; } /* Magenta */
 .strip-SAS        { background-color: #b700ff; box-shadow: 0 0 6px #b700ff; } /* Purple */
@@ -314,6 +335,10 @@ html{scrollbar-gutter:stable}
       <b>BSEN</b>
       <small>Latest Brawl Esports news</small>
     </div>
+    <div class="side-link" data-url="https://botdrafts.pages.dev" role="link" tabindex="0">
+      <b>Botdrafts</b>
+      <small>Brawl Stars API website</small>
+    </div>
   </div>
   <div class="sidebar-footer">Brawlping &mdash; Latency tester for Brawl Stars.</div>
 </aside>
@@ -347,41 +372,41 @@ html{scrollbar-gutter:stable}
         <tr>
             <td class='service-name' colspan="2">GLOBAL SERVERS</td>
                     </tr>
-        <tr>
-            <td>
-                <div class="server-cell">
-                    <span class="region-strip strip-EA"></span>
-                    AP|Japan (Tokyo🇯🇵)</td>
-                </div>
-            </td>
-            <td class='latency' pingUrl='https://dynamodb.ap-northeast-1.amazonaws.com/ping'>
-                &nbsp;
-            </td>
-        </tr>
-        <tr>
-           <td>
-                <div class="server-cell">
-                    <span class="region-strip strip-EA"></span>
-                    AP|HongKong (Hong Kong🇭🇰)</td>
-                </div>
-            </td>
-            <td class='latency' pingUrl='https://dynamodb.ap-east-1.amazonaws.com/ping'>&nbsp;</td>
-        </tr>
-        <tr>
+                    <tr>
          <td>
                 <div class="server-cell">
-                    <span class="region-strip strip-SEA"></span>
+                    <span class="region-strip strip-APAC"></span>
                     AP|Singapore (Singapore🇸🇬)</td>
                 </div>
             </td>
-            <td class='latency' pingUrl='https://dynamodb.ap-southeast-1.amazonaws.com/ping'>
+            <td class='latency' pingUrl='https://asia-southeast1-5tkroniexa-as.a.run.app/ping'>
                 &nbsp;
             </td>
         </tr>
         <tr>
             <td>
                 <div class="server-cell">
-                    <span class="region-strip strip-SEA"></span>
+                    <span class="region-strip strip-APAC"></span>
+                    AP|Japan (Tokyo🇯🇵)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://asia-northeast1-5tkroniexa-an.a.run.app/ping'>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-APAC"></span>
+                    AP|India (Mumbai🇮🇳)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://dynamodb.ap-south-1.amazonaws.com/ping'>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-APAC"></span>
                     AP|Sydney (Sydney🇦🇺)</td>
                 </div>
             </td>
@@ -390,13 +415,13 @@ html{scrollbar-gutter:stable}
             </td>
         </tr>
         <tr>
-            <td>
+           <td>
                 <div class="server-cell">
-                    <span class="region-strip strip-SAS"></span>
-                    AP|India (Mumbai🇮🇳)</td>
+                    <span class="region-strip strip-APAC"></span>
+                    AP|HongKong (Hong Kong🇭🇰)</td>
                 </div>
             </td>
-            <td class='latency' pingUrl='https://dynamodb.ap-south-1.amazonaws.com/ping'>&nbsp;</td>
+            <td class='latency' pingUrl='https://asia-east2-5tkroniexa-df.a.run.app/ping'>&nbsp;</td>
         </tr>
         <tr>
             <td>
@@ -414,7 +439,7 @@ html{scrollbar-gutter:stable}
                     EU|Germany-2 (Frankfurt🇩🇪)</td>
                 </div>
             </td>
-            <td class='latency' pingUrl='https://dynamodb.eu-central-1.amazonaws.com/ping'>&nbsp;
+            <td class='latency' pingUrl='https://europe-west3-5tkroniexa-ey.a.run.app/ping'>&nbsp;
             </td>
         </tr>
         <tr>
@@ -443,7 +468,7 @@ html{scrollbar-gutter:stable}
                     EU|Germany-1 (Frankfurt🇩🇪)</td>
                 </div>
             </td>
-            <td class='latency' pingUrl='https://europe-west3-5tkroniexa-ey.a.run.app/ping'>&nbsp;
+            <td class='latency' pingUrl='https://cvm.eu-frankfurt.tencentcloudapi.com'>&nbsp;
             </td>
         </tr>
         <tr>
@@ -469,15 +494,6 @@ html{scrollbar-gutter:stable}
             <td>
                 <div class="server-cell">
                     <span class="region-strip strip-SA"></span>
-                    SA|Brasil-2 (Sao Paulo🇧🇷)</td>
-                </div>
-            </td>
-            <td class='latency' pingUrl='https://dynamodb.sa-east-1.amazonaws.com/ping'>&nbsp;</td>
-        </tr>
-        <tr>
-            <td>
-                <div class="server-cell">
-                    <span class="region-strip strip-SAW"></span>
                     SA|Peru (Lima🇵🇪)</td>
                 </div>
             </td>
@@ -486,11 +502,20 @@ html{scrollbar-gutter:stable}
         <tr>
             <td>
                 <div class="server-cell">
-                    <span class="region-strip strip-SAW"></span>
+                    <span class="region-strip strip-SA"></span>
+                    SA|Brasil-2 (Sao Paulo🇧🇷)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://southamerica-east1-5tkroniexa-rj.a.run.app/ping'>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-SA"></span>
                     SA|Chile-2 (Santiago🇨🇱)</td>
                 </div>
             </td>
-            <td class='latency' pingUrl='https://us-east-1-scl-1a.aws-latency-test.com/'>&nbsp;</td>
+            <td class='latency' pingUrl='https://southamerica-west1-5tkroniexa-tl.a.run.app/ping'>&nbsp;</td>
         </tr>
         <tr>
             <td>
@@ -586,6 +611,90 @@ html{scrollbar-gutter:stable}
             <td class='latency' pingUrl='https://cvm.ap-chongqing.tencentcloudapi.com'>&nbsp;
             </td>
         </tr>
+        <tr>
+            <td class='service-name' colspan="2">REMOVED SERVERS<br>
+            (HYPOTHETICAL PING)</a></td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-APAC"></span>
+                    AP|Melbourne (Melbourne🇦🇺)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://australia-southeast2-5tkroniexa-km.a.run.app/ping'>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-APAC"></span>
+                    AP|Taiwan (Xianxi🇹🇼)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://asia-east1-5tkroniexa-de.a.run.app/ping'>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-EMEA"></span>
+                    EU|Russia (Moscow🇷🇺)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://storage.yandexcloud.net'>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-EMEA"></span>
+                    ME|Bahrain (Manama🇧🇭) *OUT OF SERVICE*</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://dynamodb.me-south-1.amazonaws.com/ping'>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-SA"></span>
+                    SA|Brasil-1 (Sao Paulo🇧🇷)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://dynamodb.sa-east-1.amazonaws.com/ping'>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-SA"></span>
+                    SA|Chile-1 (Santiago🇨🇱)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://southamerica-west1-5tkroniexa-tl.a.run.app/ping'>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-NA"></span>
+                    NA|Canada (Montreal 🇨🇦)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://dynamodb.ca-central-1.amazonaws.com/ping'>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <div class="server-cell">
+                    <span class="region-strip strip-NA"></span>
+                    NA|Iowa (Council Bluffs🇺🇸)</td>
+                </div>
+            </td>
+            <td class='latency' pingUrl='https://us-central1-5tkroniexa-uc.a.run.app/ping'>&nbsp;</td>
+        </tr>
         </tbody>
     </table>
 
@@ -627,15 +736,11 @@ function currentTimeMillis() {
     signal: abortController.signal,
     'cache': 'no-store',
     'credentials': 'omit',
-    'redirect': 'error',
-    mode: supportsCors ? 'cors' : 'no-cors'
+    'redirect': 'follow',
+    mode: 'no-cors'
   };
 
-  try {
-    await fetch(url, OPTS);
-  } catch (e) {
-    if (e.name === 'AbortError') throw e;
-  }
+  await fetch(url, OPTS); // errors now propagate to doBox, which already handles them
 }
    function elapsedMillisToIcon(elapsed) {
   if (elapsed < 50) {
@@ -683,10 +788,10 @@ box.innerHTML = correctedElapsed.toString() + ' ms ' + elapsedMillisToIcon(corre
             clearTimeout(timeoutId);
         } catch (e) {
             if (timedOut && e instanceof DOMException && (e.name === 'AbortError')) {
-                box.textContent = '*Timeout*❌';
+                box.textContent = 'Timeout 🚫';
             } else {
                 console.error(e);
-                box.textContent = '*Error*❌';
+                box.textContent = 'Error ❌';
             }
         }
     }
