@@ -1,6 +1,6 @@
 {
-  "name": "Brawlteams",
-  "short_name": "Brawlteams",
+  "name": "Brawlping",
+  "short_name": "Brawlping",
   "icons": [
     {
       "src": "./web-app-manifest-192x192.png",
@@ -17,7 +17,6 @@
   ],
   "start_url": "./",
   "scope": "./",
-  "theme_color": "#110E2C",
-  "background_color": "#110E2C",
+  "theme_color": "#2A225B",
+  "background_color": "#2A225B",
   "display": "standalone"
-}
