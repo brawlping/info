@@ -31,6 +31,8 @@
     <style>
     body {
         font-family: 'Lilita One', sans-serif;
+        font-weight: 400;
+        font-synthesis: none;
         background-color: #120e2e; 
         color: #ffffff;
         margin: 0;
@@ -42,6 +44,7 @@
     }
 
     h1, h2, h3, p {
+        font-weight: 400;
         text-shadow: 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 0px 4px 0 #000;
         letter-spacing: 0.1px;
     }
@@ -53,20 +56,16 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.1px;
   
-  /* Pushes text HIGHER up inside the button (10px top, 22px bottom) */
   padding: 30px 50px 40px 50px;
   margin: 25px 0;
   cursor: pointer;
   position: relative;
   
-  /* Slanted Brawl Stars Shape */
   transform: skewX(-4deg);
   border-radius: 8px;
   
-  /* Gradient: Dark brown baseline pushed down to 92% (gives maximum light top area) */
   background: linear-gradient(180deg, #fce879 0%, #e8ba3c 92%, #8d4f23 92%, #723e19 100%);
   
-  /* Outer Black Border & Top White Highlight */
   border: 3.5px solid #000000;
   box-shadow: 
     0px 6px 0px #000000,
@@ -79,18 +78,13 @@ text-shadow: 0px 0.07em 0 #000;
   transition: transform 0.06s ease-in-out;
 }
 
-/* Keeps the text straight while the button body slants */
 button span {
   display: inline-block;
   transform: skewX(4deg);
 }
 
-/* Press animation */
 button:active {
-  /* Keeps the slant while shrinking the button to 95% size */
   transform: skewX(-4deg) scale(0.95);
-  
-  /* Retains the full 3D shadow while pressed */
   box-shadow: 
     0px 6px 0px #000000,
     inset 0px 3px 0px rgba(255, 255, 255, 0.7);
@@ -111,12 +105,11 @@ button:active {
     }
 
     th, td {
-  padding: 12px 24px; /* 12px top/bottom, 24px left/right equal spacing */
+  padding: 12px 24px;
   border-bottom: 2px solid rgba(0, 0, 0, 0.25);
   font-size: 17px;
 }
    
-    /* Right-aligns the latency number and color block so the rectangles line up perfectly */
 td.latency {
   text-align: right;
   white-space: nowrap;
@@ -130,7 +123,6 @@ td.latency {
         letter-spacing: 1px;
     }
 
-    /* Ensure the header text aligns cleanly with table content */
 th:first-child, td:first-child {
   text-align: left;
 }
@@ -154,7 +146,7 @@ th:last-child, td:last-child {
 }
 
     td.service-name {
-  text-align: center !important; /* Centers across the whole table */
+  text-align: center !important;
   font-weight: bold;
   color: #ffffff;
   background-color: rgba(0, 0, 0, 0.2);
@@ -165,14 +157,13 @@ th:last-child, td:last-child {
   font-family: 'Lilita One', sans-serif;
   font-size: 13px;
   line-height: 1.4;
-  letter-spacing: 0px; /* Removes the stretched character spacing */
-  color: #a0a0c0;      /* Muted purple-grey to match the theme */
+  letter-spacing: 0px;
+  color: #a0a0c0;
   
-  max-width: 580px;    /* Matches the exact width of your table */
+  max-width: 580px;
   margin: 20px auto 0 auto;
   text-align: center;
   
-  /* Text stroke/shadow matching the About section styling */
   text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
 }
 
@@ -183,57 +174,47 @@ th:last-child, td:last-child {
 
 .disclaimer-text a:hover{color:#72d5ff}
 
-/* Increases line spacing so text strokes don't overlap lines */
 .disclaimer-text, footer p {
   line-height: 1.6 !important;
 }
 
-/* Container for the color strip + text inside the first column */
 .server-cell {
   display: flex;
   align-items: center;
-  gap: 10px; /* Space between the color strip and server name */
+  gap: 10px;
 }
 
-/* Base style for the narrow color strip */
 .region-strip {
   width: 5px;
   height: 40px;
   border-radius: 3px;
   display: inline-block;
   flex-shrink: 0;
-  border: 1px solid rgba(0, 0, 0, 0.5); /* Subtle outline to pop against dark background */
+  border: 1px solid rgba(0, 0, 0, 0.5);
 }
 
-/* Region Color Definitions */
 .strip-APAC{background:#ee00ff;box-shadow:0 0 6px #ee00ff}
-.strip-EA  { background-color: #ff00f2; box-shadow: 0 0 6px #ff00f2; } /* Pink */
-.strip-SEA{ background-color: #ff008c; box-shadow: 0 0 6px #ff008c; } /* Magenta */
-.strip-SAS        { background-color: #b700ff; box-shadow: 0 0 6px #b700ff; } /* Purple */
-.strip-EMEA       { background-color: #0088ff; box-shadow: 0 0 6px #0088ff; } /* Blue */
-.strip-SA { background-color: #e66000; box-shadow: 0 0 6px #e66000; } /* Orange */
-.strip-SAW { background-color: #e6b400; box-shadow: 0 0 6px #e6b400; } /* Yellow */
-.strip-NA         { background-color: #91ff00; box-shadow: 0 0 6px #91ff00; } /* Green*/
-.strip-CNML      { background-color: #00ffe5; box-shadow: 0 0 6px #00ffe5; } /* Turquoise */
+.strip-EA  { background-color: #ff00f2; box-shadow: 0 0 6px #ff00f2; }
+.strip-SEA{ background-color: #ff008c; box-shadow: 0 0 6px #ff008c; }
+.strip-SAS        { background-color: #b700ff; box-shadow: 0 0 6px #b700ff; }
+.strip-EMEA       { background-color: #0088ff; box-shadow: 0 0 6px #0088ff; }
+.strip-SA { background-color: #e66000; box-shadow: 0 0 6px #e66000; }
+.strip-SAW { background-color: #e6b400; box-shadow: 0 0 6px #e6b400; }
+.strip-NA         { background-color: #91ff00; box-shadow: 0 0 6px #91ff00; }
+.strip-CNML      { background-color: #00ffe5; box-shadow: 0 0 6px #00ffe5; }
 
-/* Subtle, balanced glows for the ping indicators */
-
-/* Green (< 75ms) */
 .ping-icon-green {
   filter: drop-shadow(0px 0px 5px rgba(0, 255, 102, 0.7));
 }
 
-/* Yellow (75ms - 150ms) */
 .ping-icon-yellow {
   filter: drop-shadow(0px 0px 5px rgba(255, 204, 0, 0.7));
 }
 
-/* Orange (150ms - 250ms) - Added missing class */
 .ping-icon-orange {
   filter: drop-shadow(0px 0px 5px rgba(255, 140, 0, 0.7));
 }
 
-/* Red (> 250ms) */
 .ping-icon-red {
   filter: drop-shadow(0px 0px 5px rgba(255, 51, 51, 0.7));
 }
@@ -258,9 +239,8 @@ th:last-child, td:last-child {
 }
 
 /* ===== SIDEBAR / HAMBURGER (same as Brawlteams) ===== */
-body{padding-top:64px}   /* room for the hamburger above the title */
+body{padding-top:64px}
 
-/* the #hamburger selectors outrank Brawlping's global big-button styles */
 #hamburger{
   position:fixed;top:14px;left:14px;width:44px;height:44px;max-width:none;margin:0;padding:0;
   display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;
@@ -294,7 +274,6 @@ body{padding-top:64px}   /* room for the hamburger above the title */
 @media (max-width:600px){
   .sidebar{width:100%;max-width:100%;border-right:0}
 }
-/* touch devices: smaller buttons, safe-area aware, no hover effects */
 @media (hover:none),(pointer:coarse){
   #hamburger{width:34px;height:34px;top:8px;gap:4px;border-width:2.5px;border-radius:8px;box-shadow:0 2px 0 #000;left:max(8px,env(safe-area-inset-left))}
   #hamburger:active{box-shadow:0 2px 0 #000}
@@ -756,7 +735,7 @@ function currentTimeMillis() {
     mode: 'no-cors'
   };
 
-  await fetch(url, OPTS); // errors now propagate to doBox, which already handles them
+  await fetch(url, OPTS);
 }
    function elapsedMillisToIcon(elapsed) {
   if (elapsed < 50) {
@@ -785,7 +764,6 @@ function currentTimeMillis() {
             box.innerHTML= 'pinging';
             let lowestElapsed = 9999;
 
-// Run 3 ping tests and take the fastest result
 for (let i = 0; i < 3; i++) {
     const startTime = currentTimeMillis();
     await fetchUrl(pingUrl, supportsCors, abortController);
@@ -826,7 +804,6 @@ box.innerHTML = correctedElapsed.toString() + ' ms ' + elapsedMillisToIcon(corre
    pingButton.addEventListener('click', async function () {
   pingButton.setAttribute('disabled', 'disabled');
 
-  // Measure local browser delay once when pinging starts
   window.browserOverhead = await getLocalBrowserOverhead();
 
   let latencyBoxes = Array.from(document.querySelectorAll('.latency'));
@@ -851,10 +828,9 @@ box.innerHTML = correctedElapsed.toString() + ' ms ' + elapsedMillisToIcon(corre
         URL.revokeObjectURL(blobUrl);
         
         const overhead = performance.now() - start;
-        // Cap the overhead correction between 0ms and 10ms to prevent over-correction
         return Math.min(Math.max(overhead, 0), 10);
     } catch (e) {
-        return 0; // Fallback if blob URLs are restricted
+        return 0;
     }
 }
 
